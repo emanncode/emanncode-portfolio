@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s | EmannCode",
   },
   description:
-    "Official portfolio of EmannCode (Ifeoluwa Olajubaje). Front-end & Mobile Engineer building high-performance web applications, creator of Soldbay, Uniflow, and Ifesquare.",
+    "Official portfolio of EmannCode (Ifeoluwa Olajubaje). Front-end & Mobile Engineer building high-performance web applications, creator of Soldbay, Uniflow, Ifesquare, and Machineward.",
   keywords: [
     "EmannCode",
     "EmannCode portfolio",
@@ -34,6 +34,8 @@ export const metadata: Metadata = {
     "Soldbay creator",
     "Uniflow developer",
     "Ifesquare ledger",
+    "Machineward",
+    "Machineward PC companion",
     "Front-end Engineer",
     "Mobile Engineer",
     "React",
@@ -54,16 +56,18 @@ export const metadata: Metadata = {
   openGraph: {
     title: "EmannCode — Ifeoluwa Olajubaje | Front-end & Mobile Engineer",
     description:
-      "Official portfolio of EmannCode (Ifeoluwa Olajubaje). Front-end & Mobile Engineer building high-performance web applications, creator of Soldbay, Uniflow, and Ifesquare.",
+      "Official portfolio of EmannCode (Ifeoluwa Olajubaje). Front-end & Mobile Engineer building high-performance web applications, creator of Soldbay, Uniflow, Ifesquare, and Machineward.",
     url: "https://emanncode.work",
     siteName: "EmannCode",
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "/emann.png",
+        url: "/og-image.png",
+        secureUrl: "https://emanncode.work/og-image.png",
         width: 1200,
         height: 630,
+        type: "image/png",
         alt: "EmannCode (Ifeoluwa Olajubaje) — Front-end & Mobile Engineer",
       },
     ],
@@ -72,9 +76,10 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "EmannCode — Ifeoluwa Olajubaje | Front-end & Mobile Engineer",
     description:
-      "Official portfolio of EmannCode (Ifeoluwa Olajubaje). Front-end & Mobile Engineer building high-performance web applications, creator of Soldbay, Uniflow, and Ifesquare.",
-    images: ["/emann.png"],
+      "Official portfolio of EmannCode (Ifeoluwa Olajubaje). Front-end & Mobile Engineer building high-performance web applications, creator of Soldbay, Uniflow, Ifesquare, and Machineward.",
+    images: ["/og-image.png"],
     creator: "@emanncode",
+    site: "@emanncode",
   },
   robots: {
     index: true,
@@ -141,6 +146,14 @@ const jsonLd = {
           description:
             "Smart Inventory & Retail Ledger Engine engineered by EmannCode",
           applicationCategory: "BusinessApplication",
+        },
+        {
+          "@type": "WebApplication",
+          name: "Machineward",
+          url: "https://machineward.vercel.app",
+          description:
+            "Open-source phone companion for understanding your personal computer and taking safe action engineered by EmannCode",
+          applicationCategory: "UtilitiesApplication",
         },
       ],
     },
