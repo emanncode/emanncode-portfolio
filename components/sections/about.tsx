@@ -24,10 +24,8 @@ export default function About() {
           </h2>
           <p className="text-muted-foreground max-w-150 text-base sm:text-lg lg:text-[18px] leading-relaxed sm:leading-10 font-sans">
             Hello, I&apos;m Ifeoluwa Olajubaje,{" "}
-            <span className="text-foreground italic font-medium">a front-end engineer.</span>{" "}
-            3 years as a developer,{" "}
-            <span className="text-foreground italic font-medium">1 year</span> of experience in{" "}
-            <span className="text-foreground italic font-medium">building as an engineer</span>
+            <span className="text-foreground italic font-medium">a software developer and Computer Science student.</span>{" "}
+            I build web and mobile applications, working across frontend interfaces, backend APIs, databases, and product workflows.
           </p>
           <span className="hidden lg:block w-8 shrink-0" />
         </div>
