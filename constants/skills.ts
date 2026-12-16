@@ -3,23 +3,23 @@ import type { SkillCardItem } from "@/types/skill"
 export const skillsData: SkillCardItem[] = [
   {
     id: "frontend",
-    title: "Front-end",
+    title: "Web & Mobile",
     technologies:
-      "Typescript / React / Vue / VueX / NextJs / Redux Toolkit / Nuxt / React Native / Javascript",
+      "React / Next.js / TypeScript / JavaScript / Vue / React Native / Expo",
     variant: "solid",
   },
   {
     id: "styles",
-    title: "Styles",
-    technologies: "SCSS / SASS / POSTCSS / MUI / Material UI",
+    title: "UI Development",
+    technologies: "Tailwind CSS / CSS / Responsive Layouts / Component Design",
     variant: "outline",
     textClassName: "max-w-xs",
   },
   {
     id: "backend",
-    title: "Back-end & Database",
+    title: "Backend & Data",
     technologies:
-      "GoLang / Gin / GORM / PostgreSQL / PHP / MySQL / MongoDB / Microservices / Supabase / REST APIs / Node",
+      "Go / PHP / SQL / MySQL / SQLite / Supabase / REST APIs",
     variant: "outline",
     textClassName: "max-w-xl",
   },
