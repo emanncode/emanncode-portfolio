@@ -16,34 +16,38 @@ const sourceSerif = Source_Serif_4({
   display: "swap",
 })
 
+const portfolioDescription =
+  "Portfolio of Ifeoluwa Olajubaje (EmannCode), a Computer Science student and software developer building web, mobile, and backend applications with React, TypeScript, React Native, Go, PHP, and SQL."
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://emanncode.work"),
   title: {
-    default: "EmannCode — Ifeoluwa Olajubaje | Front-end & Mobile Engineer",
+    default: "EmannCode — Ifeoluwa Olajubaje | Software Developer",
     template: "%s | EmannCode",
   },
-  description:
-    "Official portfolio of EmannCode (Ifeoluwa Olajubaje). Front-end & Mobile Engineer building high-performance web applications, creator of Soldbay, Uniflow, Ifesquare, and Machineward.",
+  description: portfolioDescription,
   keywords: [
     "EmannCode",
-    "EmannCode portfolio",
     "Ifeoluwa Olajubaje",
-    "Soldbay",
-    "Uniflow",
-    "Ifesquare",
-    "Soldbay creator",
-    "Uniflow developer",
-    "Ifesquare ledger",
-    "Machineward",
-    "Machineward PC companion",
-    "Front-end Engineer",
-    "Mobile Engineer",
+    "Software Developer",
+    "Computer Science student",
+    "Web Development",
+    "Mobile Development",
+    "Backend Development",
     "React",
     "Next.js",
     "TypeScript",
+    "React Native",
+    "Expo",
+    "Go",
+    "PHP",
+    "SQL",
+    "Supabase",
     "Tailwind CSS",
-    "Software Engineer",
-    "Web Developer",
+    "Soldbay",
+    "UniFlow",
+    "IfeSquare",
+    "Machineward",
   ],
   authors: [
     { name: "EmannCode (Ifeoluwa Olajubaje)", url: "https://emanncode.work" },
@@ -54,9 +58,8 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "EmannCode — Ifeoluwa Olajubaje | Front-end & Mobile Engineer",
-    description:
-      "Official portfolio of EmannCode (Ifeoluwa Olajubaje). Front-end & Mobile Engineer building high-performance web applications, creator of Soldbay, Uniflow, Ifesquare, and Machineward.",
+    title: "EmannCode — Ifeoluwa Olajubaje | Software Developer",
+    description: portfolioDescription,
     url: "https://emanncode.work",
     siteName: "EmannCode",
     locale: "en_US",
@@ -68,15 +71,14 @@ export const metadata: Metadata = {
         width: 1200,
         height: 630,
         type: "image/png",
-        alt: "EmannCode (Ifeoluwa Olajubaje) — Front-end & Mobile Engineer",
+        alt: "EmannCode (Ifeoluwa Olajubaje) — Software Developer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "EmannCode — Ifeoluwa Olajubaje | Front-end & Mobile Engineer",
-    description:
-      "Official portfolio of EmannCode (Ifeoluwa Olajubaje). Front-end & Mobile Engineer building high-performance web applications, creator of Soldbay, Uniflow, Ifesquare, and Machineward.",
+    title: "EmannCode — Ifeoluwa Olajubaje | Software Developer",
+    description: portfolioDescription,
     images: ["/og-image.png"],
     creator: "@emanncode",
     site: "@emanncode",
@@ -104,7 +106,7 @@ const jsonLd = {
       alternateName: ["Ifeoluwa Olajubaje", "Emmanuel Olajubaje"],
       url: "https://emanncode.work",
       image: "https://emanncode.work/me.jpg",
-      jobTitle: "Front-end & Mobile Engineer",
+      jobTitle: "Software Developer",
       sameAs: [
         "https://x.com/emanncode",
         "https://www.linkedin.com/in/emmanuel-olajubaje-86178a42a/",
@@ -118,9 +120,14 @@ const jsonLd = {
         "Tailwind CSS",
         "JavaScript",
         "React Native",
-        "Mobile Development",
+        "Expo",
+        "Go",
+        "PHP",
+        "SQL",
+        "Supabase",
+        "REST APIs",
         "Web Development",
-        "Front-end Engineering",
+        "Mobile Development",
       ],
       workExample: [
         {
@@ -128,31 +135,31 @@ const jsonLd = {
           name: "Soldbay",
           url: "https://soldbay.shop",
           description:
-            "Peer-to-Peer Campus Marketplace engineered by EmannCode",
+            "A Nigeria-first campus marketplace project in active product and engineering development.",
           applicationCategory: "ShoppingApplication",
         },
         {
           "@type": "WebApplication",
-          name: "Uniflow",
+          name: "UniFlow",
           url: "https://uniflowapp.xyz",
           description:
-            "Academic Coordination & University Timetable Platform engineered by EmannCode",
+            "A university coordination platform with web and mobile applications; some target workflows remain in development.",
           applicationCategory: "EducationalApplication",
         },
         {
           "@type": "WebApplication",
-          name: "Ifesquare",
+          name: "IfeSquare",
           url: "https://ifesquare.uniflowapp.xyz",
           description:
-            "Smart Inventory & Retail Ledger Engine engineered by EmannCode",
+            "A daily stock-and-sales ledger for independent retailers, including a read-only AI-assisted ledger investigation feature.",
           applicationCategory: "BusinessApplication",
         },
         {
-          "@type": "WebApplication",
+          "@type": "SoftwareApplication",
           name: "Machineward",
           url: "https://machineward.vercel.app",
           description:
-            "Open-source phone companion for understanding your personal computer and taking safe action engineered by EmannCode",
+            "An early-development, open-source phone companion for monitoring a personal computer and exploring a limited set of safe remote actions.",
           applicationCategory: "UtilitiesApplication",
         },
       ],
@@ -163,8 +170,7 @@ const jsonLd = {
       url: "https://emanncode.work",
       name: "EmannCode — Official Portfolio",
       alternateName: ["EmannCode", "Ifeoluwa Olajubaje Portfolio"],
-      description:
-        "Official portfolio of EmannCode (Ifeoluwa Olajubaje), Front-end & Mobile Engineer.",
+      description: portfolioDescription,
       publisher: {
         "@id": "https://emanncode.work/#person",
       },
@@ -173,7 +179,7 @@ const jsonLd = {
       "@type": "ProfilePage",
       "@id": "https://emanncode.work/#profilepage",
       url: "https://emanncode.work",
-      name: "EmannCode — Ifeoluwa Olajubaje | Front-end & Mobile Engineer",
+      name: "EmannCode — Ifeoluwa Olajubaje | Software Developer",
       mainEntity: {
         "@id": "https://emanncode.work/#person",
       },
