@@ -2,24 +2,17 @@ import type { WorkItem } from "@/types/work"
 
 export const Works: WorkItem[] = [
   {
-    date: "04/2025 — Present",
-    time: "5months",
-    company: "Browpay",
-    position: "Frontend Engineer",
-    lang: "NextJs / Typescript",
-  },
-  {
-    date: "11/2025 — Present",
-    time: "10months",
+    date: "Dec 2025 — Present",
+    time: "Remote internship",
     company: "Rouvoo",
-    position: "Fullstack Engineer",
-    lang: "React / Typescript / PHP / MySQL",
+    position: "Frontend Developer Intern",
+    lang: "React / Tailwind CSS / Figma",
   },
   {
-    date: "04/2025 — 12/2025",
-    time: "8months",
+    date: "16 Apr 2025 — 19 Dec 2025",
+    time: "8 months · Remote",
     company: "Thegigs.co",
-    position: "Frontend Engineer",
-    lang: "Vue",
+    position: "Frontend Developer Intern",
+    lang: "Frontend development",
   },
 ]
