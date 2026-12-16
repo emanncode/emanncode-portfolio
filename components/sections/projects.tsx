@@ -21,7 +21,7 @@ export default function Projects() {
             ... /Projects ...
           </h2>
           <p className="text-muted-foreground text-sm sm:text-base font-sans max-w-md">
-            Selected full-stack web, mobile, and microservices applications engineered with precision.
+            A selection of web, mobile, and business-software projects. Each entry distinguishes implemented work from features still in development.
           </p>
         </div>
 
