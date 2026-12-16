@@ -1,21 +1,41 @@
-# Next.js template
+# EmannCode Portfolio
 
-This is a Next.js template with shadcn/ui.
+The personal portfolio of Ifeoluwa Olajubaje (EmannCode), a Computer Science student and software developer.
 
-## Adding components
+Live site: https://emanncode.work
 
-To add components to your app, run the following command:
+## What this site contains
+
+- About and current technical focus
+- Selected project case studies, with development status made explicit
+- Current working technologies
+- Internship experience
+- Contact and professional links
+
+## Stack
+
+- Next.js 16
+- React 19
+- TypeScript
+- Tailwind CSS 4
+- Motion
+- shadcn/ui and Radix UI components
+
+## Local development
+
+Requirements: Node.js and npm.
 
 ```bash
-npx shadcn@latest add button
+npm install
+npm run dev
 ```
 
-This will place the ui components in the `components` directory.
+## Checks
 
-## Using components
-
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button";
+```bash
+npm run lint
+npm run typecheck
+npm run build
 ```
+
+The site is maintained from this repository. Project descriptions distinguish implemented functionality from planned or unfinished workflows.
