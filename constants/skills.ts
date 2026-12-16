@@ -19,7 +19,7 @@ export const skillsData: SkillCardItem[] = [
     id: "backend",
     title: "Backend & Data",
     technologies:
-      "Go / PHP / SQL / MySQL / SQLite / Supabase / REST APIs",
+      "Go / PHP / Node.js / REST APIs / JWT Authentication / SQL / PostgreSQL / MySQL / SQLite / Supabase",
     variant: "outline",
     textClassName: "max-w-xl",
   },
