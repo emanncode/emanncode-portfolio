@@ -24,15 +24,14 @@ export default function Contact() {
       <div className="relative z-10 flex flex-col px-[8%]">
         {/* Main Content: Staggered Name on left, Contacts & Site info on right */}
         <div className="flex flex-col-reverse lg:flex-row justify-between items-start gap-10 sm:gap-14 lg:gap-16">
-          {/* Staggered Name Layout adapted to portfolio heading font */}
           <div className="flex flex-col select-none">
             <h2 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-semibold tracking-tight text-foreground leading-[0.95]">
               Ifeoluwa
             </h2>
             <div className="flex items-baseline gap-3 sm:gap-6 lg:gap-10 mt-1 sm:mt-2">
               <p className="flex flex-col text-[11px] sm:text-xs md:text-sm text-muted-foreground leading-tight tracking-wider uppercase shrink-0">
-                <span>Front-end</span>
-                <span>Engineer</span>
+                <span>Software</span>
+                <span>Developer</span>
               </p>
               <h2 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl xl:text-9xl font-semibold tracking-tight text-foreground/80 leading-[0.95]">
                 Olajubaje
@@ -40,14 +39,11 @@ export default function Contact() {
             </div>
           </div>
 
-          {/* Right Column: Header, Quick Nav, and Site Card */}
           <div className="w-full lg:w-auto flex flex-col items-start lg:items-end">
-            {/* Header */}
             <h2 className="font-semibold text-2xl sm:text-3xl lg:text-4xl text-foreground shrink-0 tracking-tight">
               ... /Contacts ...
             </h2>
 
-            {/* Quick Navigation Links */}
             <nav
               aria-label="Footer navigation"
               className="flex flex-wrap items-center gap-6 sm:gap-8 pt-4 sm:pt-5 text-xs sm:text-sm font-sans"
@@ -63,7 +59,6 @@ export default function Contact() {
               ))}
             </nav>
 
-            {/* Site Credit Card matching reference design */}
             <div className="w-full sm:w-80 rounded-2xl border border-muted-foreground/40 p-5 sm:p-6 backdrop-blur-xs mt-6 space-y-3">
               <p className="font-sans text-xs sm:text-base font-semibold text-foreground tracking-wider">
                 Site
@@ -76,7 +71,6 @@ export default function Contact() {
           </div>
         </div>
 
-        {/* Bottom Row: Social Links Pills using reusable SocialPill */}
         <div className="pt-12 sm:pt-16 lg:pt-20">
           <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center justify-between gap-2.5 sm:gap-3.5 lg:gap-4">
             {socialLinks.map((item, index) => (
