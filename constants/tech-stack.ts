@@ -44,12 +44,6 @@ export const STACK: TechStackItem[] = [
     blurb: "Querying and working with relational data",
   },
   {
-    name: "Supabase",
-    icon: "/tech-icons/supabase.svg",
-    color: "#3ECF8E",
-    blurb: "Backend services and data for application projects",
-  },
-  {
     name: "Tailwind CSS",
     icon: "/tech-icons/tailwindcss.svg",
     color: "#38BDF8",
