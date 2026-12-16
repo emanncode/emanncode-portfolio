@@ -62,12 +62,13 @@ export const projects: ProjectItem[] = [
       "Turso",
       "PWA",
       "REST API",
+      "JWT Auth",
     ],
     description: {
       lead: "A digital daily stock-and-sales ledger for independent retailers, designed to replace paper stock books with a structured record.",
       paragraphs: [
         "The ledger calculates sales from opening stock, receipts, and closing counts, then carries closing stock into the next business day.",
-        "The application combines a Go API with a React PWA and SQLite/Turso persistence. It includes offline handling for supported changes, role-based owner and staff access, and an audit history.",
+        "The backend is a Go API with 15 REST endpoints and JWT authentication. It works with a React PWA and SQLite/Turso persistence, including offline handling for supported changes, role-based owner and staff access, and an audit history.",
         "A read-only AI Ledger Investigator examines completed ledger days and explains evidence without editing records or treating hypotheses as facts.",
       ],
       footer: "Product status: under active development.",
